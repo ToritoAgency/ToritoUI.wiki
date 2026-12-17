@@ -1,5 +1,11 @@
 # Troubleshooting
 
+**I forgot the password.**
+Start the server once with `--reset-password`.
+
+**"The port is in use".**
+Another program, or another ToritoUI, has port 8080. Stop it or use `--port N`.
+
 **The page stopped responding after a rebuild.**
 The page is read from disk, so it can be newer than a server that is still running. Stop the server with Ctrl+C and start it again.
 

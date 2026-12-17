@@ -64,4 +64,4 @@ The bar at the bottom has three views: **All**, **API only** and **Output**. Out
 
 ## Reloading the page
 
-The program stays in the server, so you can reload the page and carry on in the same tab. The page forgets the file name, your arguments and your position in the views, and the restart button stays disabled until you load a program again. A new tab needs the full address with the part after `#`.
+The program stays in the server, so you can reload the page and carry on in the same tab. The page forgets the file name, your arguments and your position in the views, and the restart button stays disabled until you load a program again. A new tab in the same browser is already signed in.

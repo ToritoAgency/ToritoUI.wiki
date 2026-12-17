@@ -27,10 +27,12 @@ cmake --build build -j3
 ./build/torito-ui
 ```
 
-The server prints an address. Open it in your browser and keep it private: the part after `#` is the key to the session. Stop the server with Ctrl+C.
+The first start asks you to choose a password in the terminal, 8 characters or more. Then open `http://127.0.0.1:8080/` and sign in. The browser stays signed in until you press **Sign out** or change the password. Stop the server with Ctrl+C.
 
 | Option | Meaning |
 | --- | --- |
+| `--port N` | Listen on another port instead of 8080 |
+| `--reset-password` | Choose a new password. This signs out every browser |
 | `--vfs DIR` | Start with a folder as the [virtual file system](Virtual-file-system) |
 | `--hooks DIR` | Keep your [Lua hook](Lua-hooks) overrides in this folder. Without it they are lost when the server stops |
 
